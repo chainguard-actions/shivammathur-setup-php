@@ -1,6 +1,16 @@
 {
   "owner": "shivammathur",
   "repo": "setup-php",
-  "version": "",
-  "url": "https://github.com/shivammathur/setup-php"
+  "version": "2.41.0",
+  "commit_sha": "c91f2a269170e088f7ac26baf75b2ed61772ce8a",
+  "url": "https://github.com/shivammathur/setup-php",
+  "policy_sha": "374911c4be584df24e6da57af2d990570ef0f859",
+  "test_policy_sha": "843adf9e4b8f85d0c08b27b9d0b09dd094b54702",
+  "test_agent_version": "2",
+  "harden_agent_version": "2",
+  "dist_artifact": {
+    "gcs_uri": "gs://patch-actions-node-artifacts/dist-artifacts/shivammathur/setup-php/2.41.0/sha256-bbc4f138e3cf06faae40a82556b47cebd240114970736e3d83e6f2a28a540d9d.tar.gz",
+    "sha256": "bbc4f138e3cf06faae40a82556b47cebd240114970736e3d83e6f2a28a540d9d",
+    "size_bytes": 15614
+  }
 }

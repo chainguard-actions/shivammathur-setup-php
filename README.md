@@ -13,6 +13,7 @@ Hardened by [Chainguard](https://www.chainguard.dev) from the upstream action at
 | 2.37.2 | [`2.37.2`](https://github.com/chainguard-actions/shivammathur-setup-php/tree/2.37.2) | [`f3e473d`](https://github.com/shivammathur/setup-php/commit/f3e473d116dcccaddc5834248c87452386958240) | [`HARDENING.md`](https://github.com/chainguard-actions/shivammathur-setup-php/blob/2.37.2/HARDENING.md) |
 | 2.40.0 | [`2.40.0`](https://github.com/chainguard-actions/shivammathur-setup-php/tree/2.40.0) | [`eb7c497`](https://github.com/shivammathur/setup-php/commit/eb7c497e18156a6bbabfef1d3a82760b9eda3962) | [`HARDENING.md`](https://github.com/chainguard-actions/shivammathur-setup-php/blob/2.40.0/HARDENING.md) |
 | 2.40.0-beta | [`2.40.0-beta`](https://github.com/chainguard-actions/shivammathur-setup-php/tree/2.40.0-beta) | [`bc12f5c`](https://github.com/shivammathur/setup-php/commit/bc12f5cef4c73a871331e196ff380d38232ba293) | [`HARDENING.md`](https://github.com/chainguard-actions/shivammathur-setup-php/blob/2.40.0-beta/HARDENING.md) |
+| 2.41.0 | [`2.41.0`](https://github.com/chainguard-actions/shivammathur-setup-php/tree/2.41.0) | [`c91f2a2`](https://github.com/shivammathur/setup-php/commit/c91f2a269170e088f7ac26baf75b2ed61772ce8a) | [`HARDENING.md`](https://github.com/chainguard-actions/shivammathur-setup-php/blob/2.41.0/HARDENING.md) |
 
 ## Privacy
 
